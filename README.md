@@ -114,10 +114,10 @@ _For more examples, please refer to the [Documentation](https://example.com)_
 <!-- ROADMAP -->
 ## Roadmap
 
-- [ ] Initialize the project
+- [x] Initialize the project
     - [x] Set up the project
     - [x] Fill out the README file
-    - [ ] Put some details of the project in the Github Page
+    - [x] Put some details of the project in the Github Page
 - [ ] Orchestrate the back-end of the project
     - [ ] Initiate the database
     - [ ] Plan out the required libraries
